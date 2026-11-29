@@ -2,11 +2,6 @@
     "username": "Yashmalik2004",
     "days": [
         {
-            "date": "2025-11-23",
-            "count": 0,
-            "level": 0
-        },
-        {
             "date": "2025-11-30",
             "count": 0,
             "level": 0
@@ -267,7 +262,7 @@
             "level": 2
         },
         {
-            "date": "2025-11-24",
+            "date": "2026-11-29",
             "count": 0,
             "level": 0
         },
@@ -532,11 +527,6 @@
             "level": 1
         },
         {
-            "date": "2025-11-25",
-            "count": 2,
-            "level": 1
-        },
-        {
             "date": "2025-12-02",
             "count": 0,
             "level": 0
@@ -794,11 +784,6 @@
         {
             "date": "2026-11-24",
             "count": 6,
-            "level": 1
-        },
-        {
-            "date": "2025-11-26",
-            "count": 3,
             "level": 1
         },
         {
@@ -1062,11 +1047,6 @@
             "level": 4
         },
         {
-            "date": "2025-11-27",
-            "count": 0,
-            "level": 0
-        },
-        {
             "date": "2025-12-04",
             "count": 0,
             "level": 0
@@ -1324,11 +1304,6 @@
         {
             "date": "2026-11-26",
             "count": 1,
-            "level": 1
-        },
-        {
-            "date": "2025-11-28",
-            "count": 2,
             "level": 1
         },
         {
@@ -1592,11 +1567,6 @@
             "level": 2
         },
         {
-            "date": "2025-11-29",
-            "count": 0,
-            "level": 0
-        },
-        {
             "date": "2025-12-06",
             "count": 0,
             "level": 0
@@ -1858,7 +1828,7 @@
         }
     ],
     "stats": {
-        "total_contributions": 858,
+        "total_contributions": 851,
         "current_streak": 18,
         "longest_streak": 22,
         "best_day": {
@@ -1867,7 +1837,7 @@
             "level": 4
         },
         "monthly_totals": {
-            "2025-11": 7,
+            "2025-11": 0,
             "2025-12": 0,
             "2026-01": 3,
             "2026-02": 27,
