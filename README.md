@@ -234,6 +234,14 @@
 ---
 ## 🚀 Experience
 
+<img align="right" margin-top="auto" alt="coding" width=170 height=150 boder-radius=10 src="assets/imgs/rym-img.jpg">
+
+### 🔹 **AI Intern – RYM Grenergy (2026)**
+
+  - Building an AI-powered textile assessment application for BWorth, automating fabric composition analysis, quality inspection, and material valuation through image-based AI solutions.
+  - Designed and experimented with 13-class fabric composition models using ResNet-50, evaluating dataset quality, preprocessing pipelines, and model generalization across textile categories.
+  - Developing a scalable AI integration pipeline to transform fabric images into structured assessment outputs, supporting automated textile evaluation and application-level integration.
+    
 <img align="right" margin-top="auto" alt="coding" width=170 height=150 boder-radius=10 src="https://raw.githubusercontent.com/Yashmalik2004/Yashmalik2004/main/assets/imgs/hackonhills6.0.jpg">
 
 ### 🔹 **1st RANK in HACKATHON**
