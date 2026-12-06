@@ -136,6 +136,32 @@
 
 <td width="72%" valign="top">
 
+### 🔹 **Voice AI Agent – Real-Time AI Voice Support**
+*2026 | Python • LiveKit • OpenAI • Deepgram • Silero VAD • Cartesia • FastAPI • PostgreSQL*
+
+- Developed a **real-time AI voice support platform** using LiveKit and Python, enabling browser-based voice conversations for e-commerce order tracking, returns, and product-related queries.
+- Engineered a 3-stage streaming **STT–LLM–TTS pipeline** integrating Deepgram, OpenAI, and Cartesia.
+- Implemented **Silero VAD-based turn detection**, configurable 0.7-second endpointing, and real-time barge-in interruption handling.
+- Implemented 4 LLM function-calling tools for order status, customer order lookup, return initiation, and policy retrieval, integrating **RAG with OpenAI embeddings and PostgreSQL pgvector** for context-grounded responses.
+- Built a FastAPI backend with SQLAlchemy and PostgreSQL, implementing 10-minute LiveKit JWTs, API rate limiting, internal API authentication, persistent voice sessions, and Docker-based deployment.
+
+</td>
+
+<td width="28%" align="center">
+
+<img src="assets/imgs/voice-agent.jpg" width="250"/>
+
+</td>
+
+</tr>
+</table>
+
+---
+<table>
+<tr>
+
+<td width="72%" valign="top">
+
 ### 🔹 **RBAC Authentication & Authorization System**
 *Express.js • PostgreSQL • REST APIs*
 
