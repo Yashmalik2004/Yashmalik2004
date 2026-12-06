@@ -242,6 +242,8 @@
   - Designed and experimented with 13-class fabric composition models using ResNet-50, evaluating dataset quality, preprocessing pipelines, and model generalization across textile categories.
   - Developing a scalable AI integration pipeline to transform fabric images into structured assessment outputs, supporting automated textile evaluation and application-level integration.
     
+<img align="right" margin-top="auto" alt="coding" width=170 height=150 boder-radius=10 src="assets/imgs/unified-mentor.jpg">
+
 ### 🔹 **Machine Learning Intern Trainee – Unified Mentor (Jan 2025 – Mar 2025)**
 
   - Developed 3 ML solutions covering fraud detection, liver cirrhosis prediction, and ASL gesture recognition using Python, Scikit-learn, and OpenCV.
