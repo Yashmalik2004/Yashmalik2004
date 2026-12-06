@@ -9,7 +9,7 @@
   <i>If it can be automated,</i><br/><i>it probably should be.</i>
 </p>
 
----
+<p align="center"><img src="assets/dividers/divider-1.svg" width="100%" alt=""/></p>
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Github Stats </b>
 
@@ -21,7 +21,7 @@
 
 </p>
 
----
+<p align="center"><img src="assets/dividers/divider-2.svg" width="100%" alt=""/></p>
 
 ##  🚀 About Me
 
@@ -29,7 +29,7 @@
   <img src="https://raw.githubusercontent.com/Yashmalik2004/Yashmalik2004/main/assets/terminal/about.svg" width="900"/>
 </p>
 
----
+<p align="center"><img src="assets/dividers/divider-3.svg" width="100%" alt=""/></p>
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Tech Stack
 
@@ -103,7 +103,7 @@
   </tr>
 </table>
 
----
+<p align="center"><img src="assets/dividers/divider-1.svg" width="100%" alt=""/></p>
 
 ## 🏆 Projects
 <table>
@@ -130,7 +130,8 @@
 </tr>
 </table>
 
----
+<p align="center"><img src="assets/dividers/divider-2.svg" width="100%" alt=""/></p>
+
 <table>
 <tr>
 
@@ -156,7 +157,8 @@
 </tr>
 </table>
 
----
+<p align="center"><img src="assets/dividers/divider-3.svg" width="100%" alt=""/></p>
+
 <table>
 <tr>
 
@@ -181,7 +183,8 @@
 </tr>
 </table>
 
----
+<p align="center"><img src="assets/dividers/divider-1.svg" width="100%" alt=""/></p>
+
 <table>
 <tr>
 
@@ -206,7 +209,8 @@
 </tr>
 </table>
 
----
+<p align="center"><img src="assets/dividers/divider-2.svg" width="100%" alt=""/></p>
+
 <table>
 <tr>
 
@@ -231,7 +235,8 @@
 </tr>
 </table>
 
----
+<p align="center"><img src="assets/dividers/divider-3.svg" width="100%" alt=""/></p>
+
 ## 🚀 Experience
 
 <img align="right" margin-top="auto" alt="coding" width=170 height=150 boder-radius=10 src="assets/imgs/rym-img.jpg">
@@ -283,7 +288,7 @@
   - Build my 'SAY' encryption & decryption project under this internship.
   - certif( shared below ).
 
----
+<p align="center"><img src="assets/dividers/divider-1.svg" width="100%" alt=""/></p>
 
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Profile Summary </b>
 
@@ -297,7 +302,7 @@
   </a>
 </p>
 
----
+<p align="center"><img src="assets/dividers/divider-2.svg" width="100%" alt=""/></p>
 
 ## 🏆 Certificates
 
@@ -347,7 +352,7 @@
 </tr>
 </table>
 
----
+<p align="center"><img src="assets/dividers/divider-3.svg" width="100%" alt=""/></p>
 
 
 ## Let's Connect
@@ -372,6 +377,6 @@
 
 <br/>
 
----
+<p align="center"><img src="assets/dividers/divider-1.svg" width="100%" alt=""/></p>
 
 ⭐️ **Feel free to check out my repos and contribute!** 🚀
