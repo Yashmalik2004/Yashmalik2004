@@ -242,6 +242,11 @@
   - Designed and experimented with 13-class fabric composition models using ResNet-50, evaluating dataset quality, preprocessing pipelines, and model generalization across textile categories.
   - Developing a scalable AI integration pipeline to transform fabric images into structured assessment outputs, supporting automated textile evaluation and application-level integration.
     
+### 🔹 **Machine Learning Intern Trainee – Unified Mentor (Jan 2025 – Mar 2025)**
+
+  - Developed 3 ML solutions covering fraud detection, liver cirrhosis prediction, and ASL gesture recognition using Python, Scikit-learn, and OpenCV.
+  - Achieved 96.4% accuracy in liver cirrhosis prediction through feature engineering, model optimization, and cross-validation.
+    
 <img align="right" margin-top="auto" alt="coding" width=170 height=150 boder-radius=10 src="https://raw.githubusercontent.com/Yashmalik2004/Yashmalik2004/main/assets/imgs/hackonhills6.0.jpg">
 
 ### 🔹 **1st RANK in HACKATHON**
