@@ -111,6 +111,31 @@
 
 <td width="72%" valign="top">
 
+### 🔹 **StackTester – AI-Powered Infrastructure Resilience Testing Platform**
+*2026 | Python • LangGraph • FastAPI • React • Docker • Toxiproxy • OpenAI*
+
+- Developed an AI-powered infrastructure resilience testing platform featuring a **2-agent architecture** to automate failure scenario planning, infrastructure testing, and evidence-based root cause analysis.
+- Built specialized **Resilience Planning and Resilience Analysis Agents** using LangGraph and OpenAI LLMs for Docker Compose infrastructure analysis, failure hypothesis generation, and automated RCA report generation.
+- Implemented a deterministic test execution engine integrating **Docker and Toxiproxy** to simulate Redis and PostgreSQL failures, monitor application behaviour, and measure latency, availability, fault containment, and recovery performance.
+- Engineered a weighted **100-point resilience scoring system** across 4 dimensions and an evidence-grounded analysis pipeline, validated through 4 live fault-injection scenarios covering latency, bandwidth, database timeout, and network partition failures.
+
+</td>
+
+<td width="28%" align="center">
+
+<img src="assets/imgs/st-img.jpg" width="250"/>
+
+</td>
+
+</tr>
+</table>
+
+---
+<table>
+<tr>
+
+<td width="72%" valign="top">
+
 ### 🔹 **RBAC Authentication & Authorization System**
 *Express.js • PostgreSQL • REST APIs*
 
