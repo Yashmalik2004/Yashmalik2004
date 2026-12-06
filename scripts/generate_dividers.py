@@ -8,7 +8,9 @@ import math, random, sys, os
 
 OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
-W, H = 1000, 72
+W, H = 1000, 40
+BASE_H = 72  # height the shape layouts below were designed at
+K = H / BASE_H
 FRAMES = 48
 PURPLE, BLUE, CYAN = "#a855f7", "#3b82f6", "#38bdf8"
 
@@ -82,9 +84,9 @@ def particles(rng, n, colors):
         edge = rng.random() ** 1.8 * 430
         left = rng.random() < .5
         x = edge + 8 if left else W - 8 - edge
-        y = rng.uniform(8, H - 8)
+        y = rng.uniform(4, H - 4)
         dx = rng.uniform(10, 26) * (1 if left else -1)
-        dy = rng.uniform(-8, 8)
+        dy = rng.uniform(-4, 4)
         dur = rng.uniform(5, 10)
         beg = -rng.uniform(0, dur)
         peak = max(.15, .85 - edge / 520)
@@ -130,7 +132,7 @@ for vi, shapes in enumerate(VARIANTS, 1):
         particles(rng, 46, [PURPLE, BLUE, CYAN]),
     ]
     for (kind, cx, cy, s, col, spin, dur, tilt) in shapes:
-        body.append(solid(kind, cx, cy, s, col, spin, dur, tilt, uid))
+        body.append(solid(kind, cx, cy * K, max(s * K, 8), col, spin, dur, tilt, uid))
     body.append("</svg>")
     path = os.path.join(OUT, f"divider-{vi}.svg")
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
