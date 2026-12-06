@@ -376,7 +376,7 @@
     <img src="https://img.shields.io/badge/Gmail-Mail_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://www.xyz.in/" target="_blank">
+  <a href="https://portfolio-sepia-rho-64.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-a855f7?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   &nbsp;
