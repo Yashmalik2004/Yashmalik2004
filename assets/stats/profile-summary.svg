@@ -5,8 +5,8 @@
 
   <title>GitHub Profile Summary — @Yashmalik2004</title>
   <desc>
-    49 stars, 1240 commits,
-    73 PRs, 1 issues,
+    49 stars, 1291 commits,
+    74 PRs, 1 issues,
     51 repositories.
   </desc>
 
@@ -136,7 +136,7 @@
     <text x="450" y="76" text-anchor="middle" font-size="14">💻</text>
     <text x="450" y="100" text-anchor="middle"
       font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="22" font-weight="700"
-      fill="#9ece6a" filter="url(#glow)">1.2k</text>
+      fill="#9ece6a" filter="url(#glow)">1.3k</text>
     <text x="450" y="116" text-anchor="middle"
       font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="8" font-weight="600"
       fill="#565f89" letter-spacing=".8">COMMITS (2YR)</text>
@@ -147,7 +147,7 @@
     <text x="620.5" y="76" text-anchor="middle" font-size="14">🔀</text>
     <text x="620.5" y="100" text-anchor="middle"
       font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="22" font-weight="700"
-      fill="#bb9af7" filter="url(#glow)">73</text>
+      fill="#bb9af7" filter="url(#glow)">74</text>
     <text x="620.5" y="116" text-anchor="middle"
       font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="8" font-weight="600"
       fill="#565f89" letter-spacing=".8">PULL REQUESTS</text>
@@ -218,7 +218,7 @@
   </g>
 
   <!-- Segmented color bar -->
-  <rect x="26.0" y="244" width="795.4" height="9" rx="2.5" fill="#3572A5" class="lang-bar"/><rect x="822.9" y="244" width="19.5" height="9" rx="2.5" fill="#fedf5b" class="lang-bar"/><rect x="843.9" y="244" width="17.8" height="9" rx="2.5" fill="#3178c6" class="lang-bar"/><rect x="863.2" y="244" width="7.6" height="9" rx="2.5" fill="#f1e05a" class="lang-bar"/><rect x="872.4" y="244" width="7.6" height="9" rx="2.5" fill="#e34c26" class="lang-bar"/>
+  <rect x="26.0" y="244" width="794.6" height="9" rx="2.5" fill="#3572A5" class="lang-bar"/><rect x="822.1" y="244" width="19.5" height="9" rx="2.5" fill="#fedf5b" class="lang-bar"/><rect x="843.1" y="244" width="18.7" height="9" rx="2.5" fill="#3178c6" class="lang-bar"/><rect x="863.2" y="244" width="7.6" height="9" rx="2.5" fill="#f1e05a" class="lang-bar"/><rect x="872.4" y="244" width="7.6" height="9" rx="2.5" fill="#e34c26" class="lang-bar"/>
 
   <!-- Legend -->
   
@@ -232,11 +232,11 @@
       <!-- Percentage -->
       <text x="152" y="273"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="10"
-        fill="#565f89">93.8%</text>
+        fill="#565f89">93.7%</text>
       <!-- Mini bar track -->
       <rect x="182" y="265" width="80" height="6" rx="3" fill="#222436"/>
       <!-- Mini bar fill -->
-      <rect x="182" y="265" width="75.03999999999999" height="6" rx="3" fill="#3572A5" opacity=".85" class="lang-bar"/>
+      <rect x="182" y="265" width="74.96000000000001" height="6" rx="3" fill="#3572A5" opacity=".85" class="lang-bar"/>
     </g>
     <g class="f5">
       <!-- Color dot -->
@@ -264,11 +264,11 @@
       <!-- Percentage -->
       <text x="152" y="299"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="10"
-        fill="#565f89">2.1%</text>
+        fill="#565f89">2.2%</text>
       <!-- Mini bar track -->
       <rect x="182" y="291" width="80" height="6" rx="3" fill="#222436"/>
       <!-- Mini bar fill -->
-      <rect x="182" y="291" width="1.6800000000000002" height="6" rx="3" fill="#3178c6" opacity=".85" class="lang-bar"/>
+      <rect x="182" y="291" width="1.7600000000000002" height="6" rx="3" fill="#3178c6" opacity=".85" class="lang-bar"/>
     </g>
     <g class="f5">
       <!-- Color dot -->
