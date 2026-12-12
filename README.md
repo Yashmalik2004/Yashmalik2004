@@ -164,32 +164,6 @@
 
 <td width="72%" valign="top">
 
-### 🔹 **RBAC Authentication & Authorization System**
-*Express.js • PostgreSQL • REST APIs*
-
-- Built a backend system implementing **Role-Based Access Control (RBAC)** for multi-level approval workflows.
-- Developed secure authentication, authorization, employee hierarchy management, and REST APIs.
-- Designed scalable relational database schemas with optimized backend workflows.
-- Strengthened expertise in backend architecture, API security, database design, and access control.
-
-</td>
-
-<td width="28%" align="center">
-
-<img src="https://raw.githubusercontent.com/Yashmalik2004/Yashmalik2004/main/assets/imgs/rbac.jpeg" width="250"/>
-
-</td>
-
-</tr>
-</table>
-
-<p align="center"><img src="assets/dividers/divider-1.svg" width="100%" alt=""/></p>
-
-<table>
-<tr>
-
-<td width="72%" valign="top">
-
 ### 🔹 **Chef – AI Software Engineering Assistant**
 *Python • LangGraph • LangChain • Groq LLMs*
 
