@@ -5,7 +5,7 @@
 
   <title>GitHub Profile Summary — @Yashmalik2004</title>
   <desc>
-    49 stars, 1301 commits,
+    49 stars, 1321 commits,
     74 PRs, 1 issues,
     51 repositories.
   </desc>
@@ -199,7 +199,7 @@
     <g class="f3">
       <text x="789.1999999999999" y="175"
         text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="13"
-        font-weight="700" fill="#c0caf5">📈 1.3k</text>
+        font-weight="700" fill="#c0caf5">📈 1.4k</text>
       <text x="789.1999999999999" y="189"
         text-anchor="middle" font-family="'Inter','Segoe UI',system-ui,sans-serif" font-size="8"
         fill="#565f89" letter-spacing=".6">THIS YEAR</text>
@@ -218,7 +218,7 @@
   </g>
 
   <!-- Segmented color bar -->
-  <rect x="26.0" y="244" width="794.6" height="9" rx="2.5" fill="#3572A5" class="lang-bar"/><rect x="822.1" y="244" width="19.5" height="9" rx="2.5" fill="#fedf5b" class="lang-bar"/><rect x="843.1" y="244" width="18.7" height="9" rx="2.5" fill="#3178c6" class="lang-bar"/><rect x="863.2" y="244" width="7.6" height="9" rx="2.5" fill="#f1e05a" class="lang-bar"/><rect x="872.4" y="244" width="7.6" height="9" rx="2.5" fill="#e34c26" class="lang-bar"/>
+  <rect x="26.0" y="244" width="697.9" height="9" rx="2.5" fill="#3572A5" class="lang-bar"/><rect x="725.4" y="244" width="109.4" height="9" rx="2.5" fill="#DA5B0B" class="lang-bar"/><rect x="836.3" y="244" width="17.0" height="9" rx="2.5" fill="#fedf5b" class="lang-bar"/><rect x="854.8" y="244" width="16.1" height="9" rx="2.5" fill="#3178c6" class="lang-bar"/><rect x="872.4" y="244" width="6.8" height="9" rx="2.5" fill="#f1e05a" class="lang-bar"/>
 
   <!-- Legend -->
   
@@ -232,75 +232,75 @@
       <!-- Percentage -->
       <text x="152" y="273"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="10"
-        fill="#565f89">93.7%</text>
+        fill="#565f89">82.3%</text>
       <!-- Mini bar track -->
       <rect x="182" y="265" width="80" height="6" rx="3" fill="#222436"/>
       <!-- Mini bar fill -->
-      <rect x="182" y="265" width="74.96000000000001" height="6" rx="3" fill="#3572A5" opacity=".85" class="lang-bar"/>
+      <rect x="182" y="265" width="65.84" height="6" rx="3" fill="#3572A5" opacity=".85" class="lang-bar"/>
     </g>
     <g class="f5">
       <!-- Color dot -->
-      <circle cx="468" cy="269" r="5" fill="#fedf5b"/>
+      <circle cx="468" cy="269" r="5" fill="#DA5B0B"/>
       <!-- Lang name -->
       <text x="478" y="273"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="11" font-weight="700"
-        fill="#c0caf5">Cython</text>
+        fill="#c0caf5">Jupyter Notebook</text>
       <!-- Percentage -->
       <text x="588" y="273"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="10"
-        fill="#565f89">2.3%</text>
+        fill="#565f89">12.9%</text>
       <!-- Mini bar track -->
       <rect x="618" y="265" width="80" height="6" rx="3" fill="#222436"/>
       <!-- Mini bar fill -->
-      <rect x="618" y="265" width="1.8399999999999999" height="6" rx="3" fill="#fedf5b" opacity=".85" class="lang-bar"/>
+      <rect x="618" y="265" width="10.32" height="6" rx="3" fill="#DA5B0B" opacity=".85" class="lang-bar"/>
     </g>
     <g class="f5">
       <!-- Color dot -->
-      <circle cx="32" cy="295" r="5" fill="#3178c6"/>
+      <circle cx="32" cy="295" r="5" fill="#fedf5b"/>
       <!-- Lang name -->
       <text x="42" y="299"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="11" font-weight="700"
-        fill="#c0caf5">TypeScript</text>
+        fill="#c0caf5">Cython</text>
       <!-- Percentage -->
       <text x="152" y="299"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="10"
-        fill="#565f89">2.2%</text>
+        fill="#565f89">2.0%</text>
       <!-- Mini bar track -->
       <rect x="182" y="291" width="80" height="6" rx="3" fill="#222436"/>
       <!-- Mini bar fill -->
-      <rect x="182" y="291" width="1.7600000000000002" height="6" rx="3" fill="#3178c6" opacity=".85" class="lang-bar"/>
+      <rect x="182" y="291" width="1.6" height="6" rx="3" fill="#fedf5b" opacity=".85" class="lang-bar"/>
     </g>
     <g class="f5">
       <!-- Color dot -->
-      <circle cx="468" cy="295" r="5" fill="#f1e05a"/>
+      <circle cx="468" cy="295" r="5" fill="#3178c6"/>
       <!-- Lang name -->
       <text x="478" y="299"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="11" font-weight="700"
-        fill="#c0caf5">JavaScript</text>
+        fill="#c0caf5">TypeScript</text>
       <!-- Percentage -->
       <text x="588" y="299"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="10"
-        fill="#565f89">0.9%</text>
+        fill="#565f89">1.9%</text>
       <!-- Mini bar track -->
       <rect x="618" y="291" width="80" height="6" rx="3" fill="#222436"/>
       <!-- Mini bar fill -->
-      <rect x="618" y="291" width="0.7200000000000001" height="6" rx="3" fill="#f1e05a" opacity=".85" class="lang-bar"/>
+      <rect x="618" y="291" width="1.52" height="6" rx="3" fill="#3178c6" opacity=".85" class="lang-bar"/>
     </g>
     <g class="f5">
       <!-- Color dot -->
-      <circle cx="32" cy="321" r="5" fill="#e34c26"/>
+      <circle cx="32" cy="321" r="5" fill="#f1e05a"/>
       <!-- Lang name -->
       <text x="42" y="325"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="11" font-weight="700"
-        fill="#c0caf5">HTML</text>
+        fill="#c0caf5">JavaScript</text>
       <!-- Percentage -->
       <text x="152" y="325"
         font-family="'JetBrains Mono','Fira Code','Courier New',monospace" font-size="10"
-        fill="#565f89">0.9%</text>
+        fill="#565f89">0.8%</text>
       <!-- Mini bar track -->
       <rect x="182" y="317" width="80" height="6" rx="3" fill="#222436"/>
       <!-- Mini bar fill -->
-      <rect x="182" y="317" width="0.7200000000000001" height="6" rx="3" fill="#e34c26" opacity=".85" class="lang-bar"/>
+      <rect x="182" y="317" width="0.64" height="6" rx="3" fill="#f1e05a" opacity=".85" class="lang-bar"/>
     </g>
   
   <g class="f6">
